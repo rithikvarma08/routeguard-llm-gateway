@@ -1,0 +1,57 @@
+{
+  "question": "Compute (45 + 15) / 3.",
+  "final_answer": "20",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000102225,
+  "total_latency_ms": 1006.87,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "524409ee-37d2-44e6-985c-8bbb461f53ad",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_86a6c96d-fa0e-406e-bd7b-c8c899d3161f",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"(45 + 15) / 3\"}",
+          "result": "20",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 465,
+      "output_tokens": 55,
+      "cost_usd": 5.1375e-05,
+      "latency_ms": 498.9,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "544867bf-1ce8-4bec-b212-e4fdc157962f",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 20",
+      "tool_calls": [],
+      "input_tokens": 498,
+      "output_tokens": 45,
+      "cost_usd": 5.085e-05,
+      "latency_ms": 507.97,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

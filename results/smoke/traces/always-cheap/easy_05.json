@@ -1,0 +1,57 @@
+{
+  "question": "How many words are in the sentence 'the quick brown fox jumps'?",
+  "final_answer": "5",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.585e-05,
+  "total_latency_ms": 1003.84,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "ef8e2b14-3b2a-4d53-8173-90867f9fe0a1",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_06e91abb-cd68-41fd-ba61-cb20d8bc42fc",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"word_count\",\"value\":\"the quick brown fox jumps\"}",
+          "result": "5",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 468,
+      "output_tokens": 47,
+      "cost_usd": 4.92e-05,
+      "latency_ms": 498.37,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "cf896346-5722-472e-932d-3eabcf2a31f8",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "FINAL ANSWER: 5",
+      "tool_calls": [],
+      "input_tokens": 502,
+      "output_tokens": 30,
+      "cost_usd": 4.6649999999999996e-05,
+      "latency_ms": 505.47,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

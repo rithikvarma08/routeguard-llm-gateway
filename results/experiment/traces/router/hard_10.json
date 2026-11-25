@@ -1,0 +1,83 @@
+{
+  "question": "Look up the speed of light, then calculate how far light travels in 0.5 seconds. Return the distance in meters without commas.",
+  "final_answer": "149896229",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.00028035,
+  "total_latency_ms": 7230.21,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "5682d5da-deff-4ec6-919f-0d8f8c8d4ba9",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2) | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_ec042ce8-c3fc-4108-b3ee-e89414d0be89",
+          "name": "lookup",
+          "arguments": "{\"query\":\"speed of light\"}",
+          "result": "299,792,458 meters per second",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 482,
+      "output_tokens": 88,
+      "cost_usd": 6.255e-05,
+      "latency_ms": 2228.69,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "1dee5aea-6e98-4336-9331-2ab4e4486f22",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2) | 1 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_abc2d521-07be-4f7a-8027-23bb3319ddd4",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"299792458 * 0.5\"}",
+          "result": "149896229",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 515,
+      "output_tokens": 85,
+      "cost_usd": 0.00012825,
+      "latency_ms": 1167.45,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "eaaae402-e0e9-474f-bd0d-109dd13a4a9f",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2) | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 149896229",
+      "tool_calls": [],
+      "input_tokens": 549,
+      "output_tokens": 12,
+      "cost_usd": 8.955e-05,
+      "latency_ms": 3834.07,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

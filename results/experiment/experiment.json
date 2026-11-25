@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-11-22T15:48:05+00:00",
+  "task_count": 30,
+  "policies": [
+    {
+      "policy": "always-cheap",
+      "tasks": 30,
+      "passed": 29,
+      "pass_rate": 0.9667,
+      "scorer_scores": {
+        "answer": 0.9667,
+        "tool": 1.0,
+        "step": 0.9667
+      },
+      "scorer_pass_rates": {
+        "answer": 0.9667,
+        "tool": 1.0,
+        "step": 0.9667
+      },
+      "total_cost_usd": 0.004922025,
+      "avg_latency_ms": 3361.36,
+      "avg_steps": 2.27,
+      "by_difficulty": {
+        "easy": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.0009603,
+          "avg_latency_ms": 977.94
+        },
+        "medium": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.0016506,
+          "avg_latency_ms": 4633.86
+        },
+        "hard": {
+          "tasks": 10,
+          "passed": 9,
+          "pass_rate": 0.9,
+          "answer_score": 0.9,
+          "tool_score": 1.0,
+          "step_score": 0.9,
+          "total_cost_usd": 0.002311125,
+          "avg_latency_ms": 4472.27
+        }
+      }
+    },
+    {
+      "policy": "always-strong",
+      "tasks": 30,
+      "passed": 30,
+      "pass_rate": 1.0,
+      "scorer_scores": {
+        "answer": 1.0,
+        "tool": 1.0,
+        "step": 1.0
+      },
+      "scorer_pass_rates": {
+        "answer": 1.0,
+        "tool": 1.0,
+        "step": 1.0
+      },
+      "total_cost_usd": 0.0068217,
+      "avg_latency_ms": 2948.34,
+      "avg_steps": 2.23,
+      "by_difficulty": {
+        "easy": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.001914,
+          "avg_latency_ms": 1114.9
+        },
+        "medium": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.002382975,
+          "avg_latency_ms": 3705.15
+        },
+        "hard": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.002524725,
+          "avg_latency_ms": 4024.98
+        }
+      }
+    },
+    {
+      "policy": "router",
+      "tasks": 30,
+      "passed": 30,
+      "pass_rate": 1.0,
+      "scorer_scores": {
+        "answer": 1.0,
+        "tool": 1.0,
+        "step": 1.0
+      },
+      "scorer_pass_rates": {
+        "answer": 1.0,
+        "tool": 1.0,
+        "step": 1.0
+      },
+      "total_cost_usd": 0.00545265,
+      "avg_latency_ms": 2561.5,
+      "avg_steps": 2.27,
+      "by_difficulty": {
+        "easy": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.00096,
+          "avg_latency_ms": 896.09
+        },
+        "medium": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.0019272,
+          "avg_latency_ms": 2167.72
+        },
+        "hard": {
+          "tasks": 10,
+          "passed": 10,
+          "pass_rate": 1.0,
+          "answer_score": 1.0,
+          "tool_score": 1.0,
+          "step_score": 1.0,
+          "total_cost_usd": 0.00256545,
+          "avg_latency_ms": 4620.69
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "router_cost_reduction_vs_strong_pct": 20.07,
+    "router_pass_rate_gap_vs_strong_points": 0.0,
+    "router_cost_premium_vs_cheap_pct": 10.78
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "question": "What is 2 to the power of 10?",
+  "final_answer": "1024",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.255e-05,
+  "total_latency_ms": 974.41,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "b7091912-e993-4978-b731-585b03b2b91d",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_1cd987ff-e1a0-4eca-821a-c698f6576bb9",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"2**10\"}",
+          "result": "1024",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 465,
+      "output_tokens": 38,
+      "cost_usd": 4.6275e-05,
+      "latency_ms": 493.64,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "caf0f8df-11df-420b-a11a-e74c4ccdec68",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "FINAL ANSWER: 1024",
+      "tool_calls": [],
+      "input_tokens": 493,
+      "output_tokens": 31,
+      "cost_usd": 4.6275e-05,
+      "latency_ms": 480.77,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

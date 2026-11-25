@@ -1,0 +1,57 @@
+{
+  "question": "What is 12 * 7?",
+  "final_answer": "84",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.03e-05,
+  "total_latency_ms": 1098.88,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "5c227672-5ce9-4f6f-afa1-de1262889ef4",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_3b2dd25b-6937-41ad-98b6-6a827e9d6944",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"12 * 7\"}",
+          "result": "84",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 462,
+      "output_tokens": 34,
+      "cost_usd": 4.484999999999999e-05,
+      "latency_ms": 493.9,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "69e23346-e687-4b71-873a-0d91f18a14a9",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 84",
+      "tool_calls": [],
+      "input_tokens": 490,
+      "output_tokens": 29,
+      "cost_usd": 4.545e-05,
+      "latency_ms": 604.98,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

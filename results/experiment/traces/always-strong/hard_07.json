@@ -1,0 +1,58 @@
+{
+  "question": "Prove whether 97 is prime by checking divisors up to its square root. Answer yes or no.",
+  "final_answer": "yes",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000197775,
+  "total_latency_ms": 2639.75,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "6d016f82-7ce7-44c4-b37c-88991b210f55",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_3eb38235-1662-4a87-a0fc-2c74786d0a1f",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"sqrt(97)\"}",
+          "result": "9.8488578018",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 476,
+      "output_tokens": 104,
+      "cost_usd": 0.00013379999999999997,
+      "latency_ms": 435.09,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "2fe9faf3-b459-416f-ad61-b8ac3b98f77b",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: yes",
+      "tool_calls": [],
+      "input_tokens": 509,
+      "output_tokens": 86,
+      "cost_usd": 6.3975e-05,
+      "latency_ms": 2204.66,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

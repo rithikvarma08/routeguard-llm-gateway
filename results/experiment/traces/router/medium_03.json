@@ -1,0 +1,57 @@
+{
+  "question": "How many days are between 2024-01-01 and 2024-02-01?",
+  "final_answer": "31",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.96e-05,
+  "total_latency_ms": 1508.88,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "7dd5ada7-69b4-4366-b0dd-ed74f66b5ea9",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_605d073f-c7d1-46f6-896b-e341fa92d108",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"days_between\",\"value\":\"2024-01-01,2024-02-01\"}",
+          "result": "31",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 475,
+      "output_tokens": 55,
+      "cost_usd": 5.2125e-05,
+      "latency_ms": 1005.55,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "16cd8de0-d46b-4592-8b1f-e5822b10c5d1",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 31",
+      "tool_calls": [],
+      "input_tokens": 517,
+      "output_tokens": 29,
+      "cost_usd": 4.7474999999999995e-05,
+      "latency_ms": 503.33,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

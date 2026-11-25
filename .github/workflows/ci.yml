@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Unit and integration tests
+        run: pytest -q --ignore=tests/test_eval_smoke.py
+
+      # The full experiment needs a Groq key. CI runs a 3-task eval subset
+      # through the real eval runner with a mocked provider, so it is free
+      # and deterministic.
+      - name: Eval smoke subset (3 tasks, mocked provider)
+        run: pytest -q tests/test_eval_smoke.py

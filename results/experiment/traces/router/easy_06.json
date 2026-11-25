@@ -1,0 +1,57 @@
+{
+  "question": "What day of the week is 2024-01-01?",
+  "final_answer": "Monday",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0001065,
+  "total_latency_ms": 1177.46,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "65b232ef-7af7-4a60-a484-45efb826da8b",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_dd23dc07-e420-4e6c-aba5-744e5ac1c898",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"day_of_week\",\"value\":\"2024-01-01\"}",
+          "result": "Monday",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 468,
+      "output_tokens": 54,
+      "cost_usd": 5.13e-05,
+      "latency_ms": 912.39,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "6d5819ff-1086-447f-8f98-689ccddd2ae8",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: Monday",
+      "tool_calls": [],
+      "input_tokens": 504,
+      "output_tokens": 58,
+      "cost_usd": 5.519999999999999e-05,
+      "latency_ms": 265.07,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

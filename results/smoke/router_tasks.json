@@ -1,0 +1,128 @@
+[
+  {
+    "task_id": "easy_01",
+    "difficulty": "easy",
+    "question": "What is 12 * 7?",
+    "expected_answer": "84",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "84",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 84"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 9.03e-05,
+    "total_latency_ms": 1098.88,
+    "models_used": [
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "router",
+    "trace_file": "traces/router/easy_01.json"
+  },
+  {
+    "task_id": "easy_03",
+    "difficulty": "easy",
+    "question": "What is the capital of Japan?",
+    "expected_answer": "Tokyo",
+    "expected_tools": [
+      "lookup"
+    ],
+    "max_steps": 3,
+    "final_answer": "Tokyo",
+    "tools_used": [
+      "lookup"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 8.88e-05,
+    "total_latency_ms": 1308.14,
+    "models_used": [
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "router",
+    "trace_file": "traces/router/easy_03.json"
+  },
+  {
+    "task_id": "easy_05",
+    "difficulty": "easy",
+    "question": "How many words are in the sentence 'the quick brown fox jumps'?",
+    "expected_answer": "5",
+    "expected_tools": [
+      "text_date"
+    ],
+    "max_steps": 3,
+    "final_answer": "5",
+    "tools_used": [
+      "text_date"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 5"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 9.585e-05,
+    "total_latency_ms": 1002.65,
+    "models_used": [
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "router",
+    "trace_file": "traces/router/easy_05.json"
+  }
+]

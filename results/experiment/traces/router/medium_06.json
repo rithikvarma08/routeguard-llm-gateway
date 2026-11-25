@@ -1,0 +1,83 @@
+{
+  "question": "Look up the largest planet in the solar system, then count the letters in its name.",
+  "final_answer": "7",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.000261675,
+  "total_latency_ms": 5174.91,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "d8369c6f-217b-466b-9d6e-def30606d92c",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2) | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_0a6ba9a4-5291-48dc-9b8e-69207267530a",
+          "name": "lookup",
+          "arguments": "{\"query\":\"largest planet in the solar system\"}",
+          "result": "Jupiter",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 472,
+      "output_tokens": 65,
+      "cost_usd": 0.0001098,
+      "latency_ms": 2218.89,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "6626f3a0-0303-4443-90c0-aa8f9128ad57",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2) | 1 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_c995e295-bbd5-4416-85ae-73d270ab5968",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Jupiter\"}",
+          "result": "7",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 502,
+      "output_tokens": 44,
+      "cost_usd": 0.00010169999999999999,
+      "latency_ms": 1096.18,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "03871622-af31-444a-a90a-8c72fdc4bde2",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2) | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 7",
+      "tool_calls": [],
+      "input_tokens": 533,
+      "output_tokens": 34,
+      "cost_usd": 5.0175e-05,
+      "latency_ms": 1859.84,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

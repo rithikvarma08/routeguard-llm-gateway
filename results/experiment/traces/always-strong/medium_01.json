@@ -1,0 +1,82 @@
+{
+  "question": "Look up the capital of Canada, then count the letters in its name.",
+  "final_answer": "6",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.0002964,
+  "total_latency_ms": 1400.26,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "8b192401-b2f9-4f38-8785-4363e32c6cc9",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_9209a1a0-f07c-43e3-96a3-5dbe8caa13b3",
+          "name": "lookup",
+          "arguments": "{\"query\":\"capital of Canada\"}",
+          "result": "Ottawa",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 469,
+      "output_tokens": 67,
+      "cost_usd": 0.00011054999999999998,
+      "latency_ms": 613.48,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "62156bf4-7c67-4623-8cce-c37d44cc7f11",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_89adc864-f2e6-4e57-869d-c848dff65656",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Ottawa\"}",
+          "result": "6",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 496,
+      "output_tokens": 44,
+      "cost_usd": 0.00010079999999999998,
+      "latency_ms": 532.53,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "23a4536b-d655-4488-883d-59f2a6f7f4e3",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "FINAL ANSWER: 6",
+      "tool_calls": [],
+      "input_tokens": 527,
+      "output_tokens": 10,
+      "cost_usd": 8.505e-05,
+      "latency_ms": 254.25,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "question": "Look up the largest planet in the solar system, then count the letters in its name.",
+  "final_answer": "7",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.00030945,
+  "total_latency_ms": 5495.16,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "b27287fa-bbd5-473e-a663-4787709e4aca",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_571d651e-f0b6-462d-a705-2fc7740bd81c",
+          "name": "lookup",
+          "arguments": "{\"query\":\"largest planet in the solar system\"}",
+          "result": "Jupiter",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 472,
+      "output_tokens": 64,
+      "cost_usd": 0.00010919999999999998,
+      "latency_ms": 908.42,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "acc22dc3-8d84-484c-82b5-7279367e865e",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_6b42bba8-ccbc-439b-97b0-f32758bf2dfa",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Jupiter\"}",
+          "result": "7",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 502,
+      "output_tokens": 44,
+      "cost_usd": 0.00010169999999999999,
+      "latency_ms": 2145.33,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "445618ca-314b-460a-ae84-4c73a30c8d56",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 7",
+      "tool_calls": [],
+      "input_tokens": 533,
+      "output_tokens": 31,
+      "cost_usd": 9.855e-05,
+      "latency_ms": 2441.41,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

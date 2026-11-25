@@ -1,0 +1,57 @@
+{
+  "question": "How many words are in the sentence 'the quick brown fox jumps'?",
+  "final_answer": "5",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.585e-05,
+  "total_latency_ms": 619.55,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "c1204eea-703e-4a73-b7b8-bed2c7ecbf2d",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_9bb12380-a929-4f46-b9ff-2bcda82290f1",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"word_count\",\"value\":\"the quick brown fox jumps\"}",
+          "result": "5",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 468,
+      "output_tokens": 47,
+      "cost_usd": 4.92e-05,
+      "latency_ms": 307.37,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "89227a6a-0d10-4d12-ae78-d23e8d34bd2c",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 5",
+      "tool_calls": [],
+      "input_tokens": 502,
+      "output_tokens": 30,
+      "cost_usd": 4.6649999999999996e-05,
+      "latency_ms": 312.18,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

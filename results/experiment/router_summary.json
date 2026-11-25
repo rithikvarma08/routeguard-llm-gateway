@@ -1,0 +1,51 @@
+{
+  "policy": "router",
+  "tasks": 30,
+  "passed": 30,
+  "pass_rate": 1.0,
+  "scorer_scores": {
+    "answer": 1.0,
+    "tool": 1.0,
+    "step": 1.0
+  },
+  "scorer_pass_rates": {
+    "answer": 1.0,
+    "tool": 1.0,
+    "step": 1.0
+  },
+  "total_cost_usd": 0.00545265,
+  "avg_latency_ms": 2561.5,
+  "avg_steps": 2.27,
+  "by_difficulty": {
+    "easy": {
+      "tasks": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "answer_score": 1.0,
+      "tool_score": 1.0,
+      "step_score": 1.0,
+      "total_cost_usd": 0.00096,
+      "avg_latency_ms": 896.09
+    },
+    "medium": {
+      "tasks": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "answer_score": 1.0,
+      "tool_score": 1.0,
+      "step_score": 1.0,
+      "total_cost_usd": 0.0019272,
+      "avg_latency_ms": 2167.72
+    },
+    "hard": {
+      "tasks": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "answer_score": 1.0,
+      "tool_score": 1.0,
+      "step_score": 1.0,
+      "total_cost_usd": 0.00256545,
+      "avg_latency_ms": 4620.69
+    }
+  }
+}

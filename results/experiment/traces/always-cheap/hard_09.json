@@ -1,0 +1,83 @@
+{
+  "question": "Compare two investments: $1,000 at 5% simple interest for 3 years versus $1,000 at 4% compounded annually for 3 years. Which earns more, and by how much? Return only the difference in dollars.",
+  "final_answer": "",
+  "finished": false,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.000537525,
+  "total_latency_ms": 7959.04,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "4e89302f-2a90-42b9-8c6a-a857f545fe61",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_1aa889ee-7787-4ec1-96f0-7346eafd4012",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"1150-1124.864\"}",
+          "result": "25.136",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 504,
+      "output_tokens": 309,
+      "cost_usd": 0.0001305,
+      "latency_ms": 2439.6,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "af956c69-cdee-44a8-b017-5872f434b884",
+      "model": "openai/gpt-oss-120b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 3 failed attempt(s) before success | fallback from openai/gpt-oss-20b",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_845647d7-1559-430f-8483-391fe7056cad",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"round(25.136,2)\"}",
+          "result": "25",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 537,
+      "output_tokens": 217,
+      "cost_usd": 0.00021075,
+      "latency_ms": 2681.75,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "4637786a-b55c-498e-87dc-e904199345ab",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [],
+      "input_tokens": 569,
+      "output_tokens": 512,
+      "cost_usd": 0.000196275,
+      "latency_ms": 2837.69,
+      "cache_hit": false,
+      "finish_reason": "length",
+      "error": null
+    }
+  ]
+}

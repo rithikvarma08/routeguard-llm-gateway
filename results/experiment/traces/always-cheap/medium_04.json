@@ -1,0 +1,58 @@
+{
+  "question": "What is 100 degrees Celsius in Fahrenheit?",
+  "final_answer": "212",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000150225,
+  "total_latency_ms": 4137.92,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "9ea96569-19fc-466d-804b-ecae9a0a2898",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_a8509ece-9eec-4e15-b56f-ac202050ea0e",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"100 * 9/5 + 32\"}",
+          "result": "212",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 463,
+      "output_tokens": 87,
+      "cost_usd": 6.0825e-05,
+      "latency_ms": 2020.58,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "acbce418-a3d6-4141-aee3-c2826822ec30",
+      "model": "openai/gpt-oss-120b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 3 failed attempt(s) before success | fallback from openai/gpt-oss-20b",
+      "content": "FINAL ANSWER: 212",
+      "tool_calls": [],
+      "input_tokens": 496,
+      "output_tokens": 25,
+      "cost_usd": 8.939999999999999e-05,
+      "latency_ms": 2117.34,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

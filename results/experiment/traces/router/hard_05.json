@@ -1,0 +1,58 @@
+{
+  "question": "Analyze this pricing: a 3-pack costs $12, a 5-pack costs $18, and a 10-pack costs $32. Return the lowest price per item.",
+  "final_answer": "3.2",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000214875,
+  "total_latency_ms": 4578.61,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "abd176fc-bd52-4341-9018-5b9cc0a9a47e",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: reasoning keyword 'analyze', tool use required (score 3 >= 2) | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_3ed16715-c897-4c98-ab60-6588bb2c1062",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"12/3\"}",
+          "result": "4",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 490,
+      "output_tokens": 126,
+      "cost_usd": 0.0001491,
+      "latency_ms": 2341.68,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "9bd8dc62-2466-4eab-904d-ecc272d84b40",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "strong: reasoning keyword 'analyze', tool use required (score 3 >= 2) | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 3.2",
+      "tool_calls": [],
+      "input_tokens": 517,
+      "output_tokens": 90,
+      "cost_usd": 6.5775e-05,
+      "latency_ms": 2236.93,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

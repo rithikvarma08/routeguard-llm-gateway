@@ -1,0 +1,57 @@
+{
+  "question": "What is 100 degrees Celsius in Fahrenheit?",
+  "final_answer": "212",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0002064,
+  "total_latency_ms": 1307.43,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "324ceaa2-8267-43fd-9a63-86d0d3a8b64b",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_bb4aca37-c2e3-4f10-9438-4010ee2d7e38",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"100 * 9 / 5 + 32\"}",
+          "result": "212",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 463,
+      "output_tokens": 79,
+      "cost_usd": 0.00011685,
+      "latency_ms": 692.82,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "51be69ee-30ab-4d2b-8315-32be43e30cd2",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "FINAL ANSWER: 212",
+      "tool_calls": [],
+      "input_tokens": 497,
+      "output_tokens": 25,
+      "cost_usd": 8.955e-05,
+      "latency_ms": 614.61,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

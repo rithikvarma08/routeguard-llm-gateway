@@ -1,0 +1,58 @@
+{
+  "question": "Prove that the sum of the first 10 positive integers is 55, and return the final number.",
+  "final_answer": "55",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000199725,
+  "total_latency_ms": 2560.41,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "a1aaf5db-b018-4556-b212-5f5444423e15",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_749a497d-2040-444d-8ab4-fe7e4b1ba00c",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"1+2+3+4+5+6+7+8+9+10\"}",
+          "result": "55",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 476,
+      "output_tokens": 132,
+      "cost_usd": 0.0001506,
+      "latency_ms": 703.98,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "931a9aa3-0239-4b6f-b6c8-b02bd0f57beb",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 55",
+      "tool_calls": [],
+      "input_tokens": 519,
+      "output_tokens": 34,
+      "cost_usd": 4.9125e-05,
+      "latency_ms": 1856.43,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

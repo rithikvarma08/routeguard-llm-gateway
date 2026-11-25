@@ -1,0 +1,57 @@
+{
+  "question": "Prove that the sum of the first 10 positive integers is 55, and return the final number.",
+  "final_answer": "55",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000113025,
+  "total_latency_ms": 4305.87,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "d39bd046-3e24-4522-8330-23b9a67c535f",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_c3165466-651d-4d56-b035-df637f8735c5",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"1+2+3+4+5+6+7+8+9+10\"}",
+          "result": "55",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 476,
+      "output_tokens": 94,
+      "cost_usd": 6.39e-05,
+      "latency_ms": 2253.01,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "c7671a4f-3a5c-46a4-ac2a-098c881df867",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 55",
+      "tool_calls": [],
+      "input_tokens": 519,
+      "output_tokens": 34,
+      "cost_usd": 4.9125e-05,
+      "latency_ms": 2052.86,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

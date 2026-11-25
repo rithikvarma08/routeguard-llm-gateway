@@ -1,0 +1,57 @@
+{
+  "question": "Reverse the word 'gateway'.",
+  "final_answer": "yawetag",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0001881,
+  "total_latency_ms": 1208.98,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "50df3d70-0981-48df-8191-bef9829eb058",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_91247670-b934-4619-a5a6-96c9bf1946ec",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"reverse\",\"value\":\"gateway\"}",
+          "result": "yawetag",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 460,
+      "output_tokens": 50,
+      "cost_usd": 9.9e-05,
+      "latency_ms": 603.08,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "d5e16237-6151-471d-b788-c0aa2d9cfc25",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "FINAL ANSWER: yawetag",
+      "tool_calls": [],
+      "input_tokens": 490,
+      "output_tokens": 26,
+      "cost_usd": 8.91e-05,
+      "latency_ms": 605.9,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "question": "What is 12 * 7?",
+  "final_answer": "84",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.03e-05,
+  "total_latency_ms": 1014.54,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "fac205b5-1acc-4bcb-995d-3dcdf3d48e41",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_ccaa16c5-104a-4c9d-997c-c31098ec69ec",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"12 * 7\"}",
+          "result": "84",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 462,
+      "output_tokens": 34,
+      "cost_usd": 4.484999999999999e-05,
+      "latency_ms": 849.18,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "5e922b94-2a1f-4465-a258-506fbdf87c4e",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "FINAL ANSWER: 84",
+      "tool_calls": [],
+      "input_tokens": 490,
+      "output_tokens": 29,
+      "cost_usd": 4.545e-05,
+      "latency_ms": 165.36,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "question": "Debug the logic and compute the correct total: three items cost 19.99, 5.49, and 12.50, but a 10% discount applies only to the first item. Return the final total without rounding.",
+  "final_answer": "35.981",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000240375,
+  "total_latency_ms": 2964.65,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "73c6b0f0-585b-4dd8-b5fb-57ceae0bc402",
+      "model": "openai/gpt-oss-120b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 3 failed attempt(s) before success | fallback from openai/gpt-oss-20b",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_89b80ea2-9e8b-4ba7-8216-6705739ae116",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"19.99*0.9 + 5.49 + 12.50\"}",
+          "result": "35.981",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 502,
+      "output_tokens": 134,
+      "cost_usd": 0.0001557,
+      "latency_ms": 2460.83,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "95c0ddeb-9307-4463-9ef8-8fe20da6e95e",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "FINAL ANSWER: 35.981",
+      "tool_calls": [],
+      "input_tokens": 545,
+      "output_tokens": 146,
+      "cost_usd": 8.4675e-05,
+      "latency_ms": 503.82,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

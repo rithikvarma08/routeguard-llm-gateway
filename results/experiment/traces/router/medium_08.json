@@ -1,0 +1,57 @@
+{
+  "question": "How many days after 2024-07-04 is 2024-07-14?",
+  "final_answer": "10",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.00012705,
+  "total_latency_ms": 1187.88,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "f309fc36-3da7-4174-bb40-247bf5471caf",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_c871f6a7-54dc-4d68-bd02-63be20274a66",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"days_between\",\"value\":\"2024-07-04,2024-07-14\"}",
+          "result": "10",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 474,
+      "output_tokens": 91,
+      "cost_usd": 6.285e-05,
+      "latency_ms": 483.57,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "7b345605-6f61-4700-a427-2088330db3b1",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 10",
+      "tool_calls": [],
+      "input_tokens": 516,
+      "output_tokens": 85,
+      "cost_usd": 6.419999999999999e-05,
+      "latency_ms": 704.31,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

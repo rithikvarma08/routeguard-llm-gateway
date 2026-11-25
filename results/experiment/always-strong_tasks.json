@@ -1,0 +1,1286 @@
+[
+  {
+    "task_id": "easy_01",
+    "difficulty": "easy",
+    "question": "What is 12 * 7?",
+    "expected_answer": "84",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "84",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 84"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001884,
+    "total_latency_ms": 1232.9,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_01.json"
+  },
+  {
+    "task_id": "easy_02",
+    "difficulty": "easy",
+    "question": "Compute (45 + 15) / 3.",
+    "expected_answer": "20",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "20",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 20"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.00019545,
+    "total_latency_ms": 1212.84,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_02.json"
+  },
+  {
+    "task_id": "easy_03",
+    "difficulty": "easy",
+    "question": "What is the capital of Japan?",
+    "expected_answer": "Tokyo",
+    "expected_tools": [
+      "lookup"
+    ],
+    "max_steps": 3,
+    "final_answer": "Tokyo",
+    "tools_used": [
+      "lookup"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.00018,
+    "total_latency_ms": 898.89,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_03.json"
+  },
+  {
+    "task_id": "easy_04",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for gold?",
+    "expected_answer": "Au",
+    "expected_tools": [
+      "lookup"
+    ],
+    "max_steps": 3,
+    "final_answer": "Au",
+    "tools_used": [
+      "lookup"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.00019605,
+    "total_latency_ms": 1164.09,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_04.json"
+  },
+  {
+    "task_id": "easy_05",
+    "difficulty": "easy",
+    "question": "How many words are in the sentence 'the quick brown fox jumps'?",
+    "expected_answer": "5",
+    "expected_tools": [
+      "text_date"
+    ],
+    "max_steps": 3,
+    "final_answer": "5",
+    "tools_used": [
+      "text_date"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 5"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001989,
+    "total_latency_ms": 1253.05,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_05.json"
+  },
+  {
+    "task_id": "easy_06",
+    "difficulty": "easy",
+    "question": "What day of the week is 2024-01-01?",
+    "expected_answer": "Monday",
+    "expected_tools": [
+      "text_date"
+    ],
+    "max_steps": 3,
+    "final_answer": "Monday",
+    "tools_used": [
+      "text_date"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001926,
+    "total_latency_ms": 1103.75,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_06.json"
+  },
+  {
+    "task_id": "easy_07",
+    "difficulty": "easy",
+    "question": "What is 2 to the power of 10?",
+    "expected_answer": "1024",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "1024",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 1024"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001905,
+    "total_latency_ms": 801.84,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_07.json"
+  },
+  {
+    "task_id": "easy_08",
+    "difficulty": "easy",
+    "question": "Who wrote Pride and Prejudice?",
+    "expected_answer": "Jane Austen",
+    "expected_tools": [
+      "lookup"
+    ],
+    "max_steps": 3,
+    "final_answer": "Jane Austen",
+    "tools_used": [
+      "lookup"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001956,
+    "total_latency_ms": 1169.14,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_08.json"
+  },
+  {
+    "task_id": "easy_09",
+    "difficulty": "easy",
+    "question": "Reverse the word 'gateway'.",
+    "expected_answer": "yawetag",
+    "expected_tools": [
+      "text_date"
+    ],
+    "max_steps": 3,
+    "final_answer": "yawetag",
+    "tools_used": [
+      "text_date"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001881,
+    "total_latency_ms": 1208.98,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_09.json"
+  },
+  {
+    "task_id": "easy_10",
+    "difficulty": "easy",
+    "question": "What is 100 minus 37?",
+    "expected_answer": "63",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "63",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 63"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001884,
+    "total_latency_ms": 1103.5,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/easy_10.json"
+  },
+  {
+    "task_id": "medium_01",
+    "difficulty": "medium",
+    "question": "Look up the capital of Canada, then count the letters in its name.",
+    "expected_answer": "6",
+    "expected_tools": [
+      "lookup",
+      "text_date"
+    ],
+    "max_steps": 5,
+    "final_answer": "6",
+    "tools_used": [
+      "lookup",
+      "text_date"
+    ],
+    "steps_used": 3,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 6"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 3/5 steps"
+    },
+    "total_cost_usd": 0.0002964,
+    "total_latency_ms": 1400.26,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_01.json"
+  },
+  {
+    "task_id": "medium_02",
+    "difficulty": "medium",
+    "question": "What is 15% of 240?",
+    "expected_answer": "36",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "36",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 36"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.000192,
+    "total_latency_ms": 1408.03,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_02.json"
+  },
+  {
+    "task_id": "medium_03",
+    "difficulty": "medium",
+    "question": "How many days are between 2024-01-01 and 2024-02-01?",
+    "expected_answer": "31",
+    "expected_tools": [
+      "text_date"
+    ],
+    "max_steps": 3,
+    "final_answer": "31",
+    "tools_used": [
+      "text_date"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 31"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0001992,
+    "total_latency_ms": 902.8,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_03.json"
+  },
+  {
+    "task_id": "medium_04",
+    "difficulty": "medium",
+    "question": "What is 100 degrees Celsius in Fahrenheit?",
+    "expected_answer": "212",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 4,
+    "final_answer": "212",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 212"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/4 steps"
+    },
+    "total_cost_usd": 0.0002064,
+    "total_latency_ms": 1307.43,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_04.json"
+  },
+  {
+    "task_id": "medium_05",
+    "difficulty": "medium",
+    "question": "Look up the chemical symbol for sodium, then count how many letters it has.",
+    "expected_answer": "2",
+    "expected_tools": [
+      "lookup",
+      "text_date"
+    ],
+    "max_steps": 4,
+    "final_answer": "2",
+    "tools_used": [
+      "lookup",
+      "text_date"
+    ],
+    "steps_used": 3,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 2"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 3/4 steps"
+    },
+    "total_cost_usd": 0.0002409,
+    "total_latency_ms": 6173.45,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_05.json"
+  },
+  {
+    "task_id": "medium_06",
+    "difficulty": "medium",
+    "question": "Look up the largest planet in the solar system, then count the letters in its name.",
+    "expected_answer": "7",
+    "expected_tools": [
+      "lookup",
+      "text_date"
+    ],
+    "max_steps": 4,
+    "final_answer": "7",
+    "tools_used": [
+      "lookup",
+      "text_date"
+    ],
+    "steps_used": 3,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 7"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 3/4 steps"
+    },
+    "total_cost_usd": 0.00030945,
+    "total_latency_ms": 5495.16,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_06.json"
+  },
+  {
+    "task_id": "medium_07",
+    "difficulty": "medium",
+    "question": "What is the average of 12, 18, and 24?",
+    "expected_answer": "18",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 3,
+    "final_answer": "18",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 18"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0002007,
+    "total_latency_ms": 3674.25,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_07.json"
+  },
+  {
+    "task_id": "medium_08",
+    "difficulty": "medium",
+    "question": "How many days after 2024-07-04 is 2024-07-14?",
+    "expected_answer": "10",
+    "expected_tools": [
+      "text_date"
+    ],
+    "max_steps": 3,
+    "final_answer": "10",
+    "tools_used": [
+      "text_date"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 10"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/3 steps"
+    },
+    "total_cost_usd": 0.0002133,
+    "total_latency_ms": 4057.93,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_08.json"
+  },
+  {
+    "task_id": "medium_09",
+    "difficulty": "medium",
+    "question": "A rectangle is 12 cm long and 5 cm wide. What is its area in square centimeters?",
+    "expected_answer": "60",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 4,
+    "final_answer": "60",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 60"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/4 steps"
+    },
+    "total_cost_usd": 0.000153375,
+    "total_latency_ms": 4304.67,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_09.json"
+  },
+  {
+    "task_id": "medium_10",
+    "difficulty": "medium",
+    "question": "Look up the number of sides of a hexagon, count the letters in 'triangle', and add the two numbers.",
+    "expected_answer": "14",
+    "expected_tools": [
+      "lookup",
+      "text_date",
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "14",
+    "tools_used": [
+      "lookup",
+      "text_date",
+      "calculator"
+    ],
+    "steps_used": 4,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 14"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 4/5 steps"
+    },
+    "total_cost_usd": 0.00037125,
+    "total_latency_ms": 8327.51,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/medium_10.json"
+  },
+  {
+    "task_id": "hard_01",
+    "difficulty": "hard",
+    "question": "Prove that the sum of the first 10 positive integers is 55, and return the final number.",
+    "expected_answer": "55",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 4,
+    "final_answer": "55",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 55"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/4 steps"
+    },
+    "total_cost_usd": 0.000199725,
+    "total_latency_ms": 2560.41,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_01.json"
+  },
+  {
+    "task_id": "hard_02",
+    "difficulty": "hard",
+    "question": "Debug this Python expression and return the corrected value: (8 + 4 * 2",
+    "expected_answer": "16",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 4,
+    "final_answer": "16",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 16"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/4 steps"
+    },
+    "total_cost_usd": 0.00025935,
+    "total_latency_ms": 3513.69,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_02.json"
+  },
+  {
+    "task_id": "hard_03",
+    "difficulty": "hard",
+    "question": "A train travels 240 km in 3 hours, then 180 km in 2 hours. What is its average speed in km/h for the whole trip?",
+    "expected_answer": "84",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "84",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 84"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/5 steps"
+    },
+    "total_cost_usd": 0.000170025,
+    "total_latency_ms": 4081.29,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_03.json"
+  },
+  {
+    "task_id": "hard_04",
+    "difficulty": "hard",
+    "question": "Compare the cost per kilogram: 3 kg for $12 versus 5 kg for $18. Return the lower cost per kilogram.",
+    "expected_answer": "3.6",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "3.6",
+    "tools_used": [
+      "calculator",
+      "calculator"
+    ],
+    "steps_used": 3,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 3.6"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 3/5 steps"
+    },
+    "total_cost_usd": 0.000292425,
+    "total_latency_ms": 6538.69,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_04.json"
+  },
+  {
+    "task_id": "hard_05",
+    "difficulty": "hard",
+    "question": "Analyze this pricing: a 3-pack costs $12, a 5-pack costs $18, and a 10-pack costs $32. Return the lowest price per item.",
+    "expected_answer": "3.2",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "3.2",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 3.2"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/5 steps"
+    },
+    "total_cost_usd": 0.000214875,
+    "total_latency_ms": 4564.93,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_05.json"
+  },
+  {
+    "task_id": "hard_06",
+    "difficulty": "hard",
+    "question": "Debug the logic and compute the correct total: three items cost 19.99, 5.49, and 12.50, but a 10% discount applies only to the first item. Return the final total without rounding.",
+    "expected_answer": "35.981",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "35.981",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 35.981"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/5 steps"
+    },
+    "total_cost_usd": 0.000234375,
+    "total_latency_ms": 2636.04,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_06.json"
+  },
+  {
+    "task_id": "hard_07",
+    "difficulty": "hard",
+    "question": "Prove whether 97 is prime by checking divisors up to its square root. Answer yes or no.",
+    "expected_answer": "yes",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 6,
+    "final_answer": "yes",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "normalized text matches"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/6 steps"
+    },
+    "total_cost_usd": 0.000197775,
+    "total_latency_ms": 2639.75,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_07.json"
+  },
+  {
+    "task_id": "hard_08",
+    "difficulty": "hard",
+    "question": "A task takes 3 people 12 days. How many days would it take 4 people at the same rate? Return the number of days.",
+    "expected_answer": "9",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "9",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 9"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/5 steps"
+    },
+    "total_cost_usd": 0.00020775,
+    "total_latency_ms": 3284.1,
+    "models_used": [
+      "openai/gpt-oss-120b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_08.json"
+  },
+  {
+    "task_id": "hard_09",
+    "difficulty": "hard",
+    "question": "Compare two investments: $1,000 at 5% simple interest for 3 years versus $1,000 at 4% compounded annually for 3 years. Which earns more, and by how much? Return only the difference in dollars.",
+    "expected_answer": "25.136",
+    "expected_tools": [
+      "calculator"
+    ],
+    "max_steps": 6,
+    "final_answer": "25.136",
+    "tools_used": [
+      "calculator"
+    ],
+    "steps_used": 2,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 25.136"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 2/6 steps"
+    },
+    "total_cost_usd": 0.0003459,
+    "total_latency_ms": 5532.66,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_09.json"
+  },
+  {
+    "task_id": "hard_10",
+    "difficulty": "hard",
+    "question": "Look up the speed of light, then calculate how far light travels in 0.5 seconds. Return the distance in meters without commas.",
+    "expected_answer": "149896229",
+    "expected_tools": [
+      "lookup",
+      "calculator"
+    ],
+    "max_steps": 5,
+    "final_answer": "149896229",
+    "tools_used": [
+      "lookup",
+      "calculator"
+    ],
+    "steps_used": 3,
+    "finished": true,
+    "repeated_call": false,
+    "hit_step_limit": false,
+    "error": null,
+    "passed": true,
+    "answer": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "number matches 149896229"
+    },
+    "tool": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "tool set matches"
+    },
+    "step": {
+      "passed": true,
+      "score": 1.0,
+      "reason": "finished in 3/5 steps"
+    },
+    "total_cost_usd": 0.000402525,
+    "total_latency_ms": 4898.2,
+    "models_used": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "policy": "always-strong",
+    "trace_file": "traces/always-strong/hard_10.json"
+  }
+]

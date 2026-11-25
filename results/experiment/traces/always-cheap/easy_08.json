@@ -1,0 +1,57 @@
+{
+  "question": "Who wrote Pride and Prejudice?",
+  "final_answer": "Jane Austen",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0001035,
+  "total_latency_ms": 1130.72,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "5673085e-b1fe-4059-9e06-c5679d0d019b",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_4ddc4128-50ae-426a-9ff8-786010e2fc32",
+          "name": "lookup",
+          "arguments": "{\"query\":\"author of Pride and Prejudice\"}",
+          "result": "Jane Austen",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 461,
+      "output_tokens": 54,
+      "cost_usd": 5.0774999999999994e-05,
+      "latency_ms": 625.81,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "8f1f6c4d-f331-4820-a40d-e221311a8a00",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "FINAL ANSWER: Jane Austen",
+      "tool_calls": [],
+      "input_tokens": 491,
+      "output_tokens": 53,
+      "cost_usd": 5.2724999999999994e-05,
+      "latency_ms": 504.91,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

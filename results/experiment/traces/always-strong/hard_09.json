@@ -1,0 +1,58 @@
+{
+  "question": "Compare two investments: $1,000 at 5% simple interest for 3 years versus $1,000 at 4% compounded annually for 3 years. Which earns more, and by how much? Return only the difference in dollars.",
+  "final_answer": "25.136",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0003459,
+  "total_latency_ms": 5532.66,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "9b5c07dd-4c8c-465a-bd03-e9567ba0a953",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_f4792db4-a2e0-4aa7-8637-48ddc76f2ac6",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"1150 - 1000 * (1 + 0.04) ** 3\"}",
+          "result": "25.136",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 504,
+      "output_tokens": 232,
+      "cost_usd": 0.0002148,
+      "latency_ms": 3020.23,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "0e8924c5-7f3d-4457-b98a-85d27446a9f1",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 25.136",
+      "tool_calls": [],
+      "input_tokens": 548,
+      "output_tokens": 300,
+      "cost_usd": 0.0001311,
+      "latency_ms": 2512.43,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

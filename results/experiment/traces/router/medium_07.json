@@ -1,0 +1,57 @@
+{
+  "question": "What is the average of 12, 18, and 24?",
+  "final_answer": "18",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.00010095,
+  "total_latency_ms": 587.48,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "d157707e-5b21-4780-af95-485ab8d2c4bb",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_208d4663-9463-4d3a-a74b-69cc423c7284",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"(12+18+24)/3\"}",
+          "result": "18",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 469,
+      "output_tokens": 65,
+      "cost_usd": 5.4674999999999994e-05,
+      "latency_ms": 418.68,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "32cd7fe3-5463-4dac-8635-2a46574fcac6",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 18",
+      "tool_calls": [],
+      "input_tokens": 501,
+      "output_tokens": 29,
+      "cost_usd": 4.627499999999999e-05,
+      "latency_ms": 168.8,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

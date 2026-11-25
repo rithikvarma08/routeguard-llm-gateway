@@ -1,0 +1,57 @@
+{
+  "question": "Reverse the word 'gateway'.",
+  "final_answer": "yawetag",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.195e-05,
+  "total_latency_ms": 1114.86,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "b375f29b-78f1-421b-be23-9fdedc9bd118",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_82ac6a27-f8fb-4aaf-aedf-e800bd7d23b3",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"reverse\",\"value\":\"gateway\"}",
+          "result": "yawetag",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 460,
+      "output_tokens": 42,
+      "cost_usd": 4.71e-05,
+      "latency_ms": 501.2,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "8f70522a-3674-476e-a6b3-6084a378963b",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: yawetag",
+      "tool_calls": [],
+      "input_tokens": 490,
+      "output_tokens": 27,
+      "cost_usd": 4.485e-05,
+      "latency_ms": 613.66,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

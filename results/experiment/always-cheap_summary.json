@@ -1,0 +1,51 @@
+{
+  "policy": "always-cheap",
+  "tasks": 30,
+  "passed": 29,
+  "pass_rate": 0.9667,
+  "scorer_scores": {
+    "answer": 0.9667,
+    "tool": 1.0,
+    "step": 0.9667
+  },
+  "scorer_pass_rates": {
+    "answer": 0.9667,
+    "tool": 1.0,
+    "step": 0.9667
+  },
+  "total_cost_usd": 0.004922025,
+  "avg_latency_ms": 3361.36,
+  "avg_steps": 2.27,
+  "by_difficulty": {
+    "easy": {
+      "tasks": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "answer_score": 1.0,
+      "tool_score": 1.0,
+      "step_score": 1.0,
+      "total_cost_usd": 0.0009603,
+      "avg_latency_ms": 977.94
+    },
+    "medium": {
+      "tasks": 10,
+      "passed": 10,
+      "pass_rate": 1.0,
+      "answer_score": 1.0,
+      "tool_score": 1.0,
+      "step_score": 1.0,
+      "total_cost_usd": 0.0016506,
+      "avg_latency_ms": 4633.86
+    },
+    "hard": {
+      "tasks": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "answer_score": 0.9,
+      "tool_score": 1.0,
+      "step_score": 0.9,
+      "total_cost_usd": 0.002311125,
+      "avg_latency_ms": 4472.27
+    }
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "easy_01",
+    "question": "What is 12 * 7?",
+    "difficulty": "easy",
+    "expected_answer": "84",
+    "expected_tools": ["calculator"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_02",
+    "question": "Compute (45 + 15) / 3.",
+    "difficulty": "easy",
+    "expected_answer": "20",
+    "expected_tools": ["calculator"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_03",
+    "question": "What is the capital of Japan?",
+    "difficulty": "easy",
+    "expected_answer": "Tokyo",
+    "expected_tools": ["lookup"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_04",
+    "question": "What is the chemical symbol for gold?",
+    "difficulty": "easy",
+    "expected_answer": "Au",
+    "expected_tools": ["lookup"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_05",
+    "question": "How many words are in the sentence 'the quick brown fox jumps'?",
+    "difficulty": "easy",
+    "expected_answer": "5",
+    "expected_tools": ["text_date"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_06",
+    "question": "What day of the week is 2024-01-01?",
+    "difficulty": "easy",
+    "expected_answer": "Monday",
+    "expected_tools": ["text_date"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_07",
+    "question": "What is 2 to the power of 10?",
+    "difficulty": "easy",
+    "expected_answer": "1024",
+    "expected_tools": ["calculator"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_08",
+    "question": "Who wrote Pride and Prejudice?",
+    "difficulty": "easy",
+    "expected_answer": "Jane Austen",
+    "expected_tools": ["lookup"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_09",
+    "question": "Reverse the word 'gateway'.",
+    "difficulty": "easy",
+    "expected_answer": "yawetag",
+    "expected_tools": ["text_date"],
+    "max_steps": 3
+  },
+  {
+    "id": "easy_10",
+    "question": "What is 100 minus 37?",
+    "difficulty": "easy",
+    "expected_answer": "63",
+    "expected_tools": ["calculator"],
+    "max_steps": 3
+  },
+  {
+    "id": "medium_01",
+    "question": "Look up the capital of Canada, then count the letters in its name.",
+    "difficulty": "medium",
+    "expected_answer": "6",
+    "expected_tools": ["lookup", "text_date"],
+    "max_steps": 5
+  },
+  {
+    "id": "medium_02",
+    "question": "What is 15% of 240?",
+    "difficulty": "medium",
+    "expected_answer": "36",
+    "expected_tools": ["calculator"],
+    "max_steps": 3
+  },
+  {
+    "id": "medium_03",
+    "question": "How many days are between 2024-01-01 and 2024-02-01?",
+    "difficulty": "medium",
+    "expected_answer": "31",
+    "expected_tools": ["text_date"],
+    "max_steps": 3
+  },
+  {
+    "id": "medium_04",
+    "question": "What is 100 degrees Celsius in Fahrenheit?",
+    "difficulty": "medium",
+    "expected_answer": "212",
+    "expected_tools": ["calculator"],
+    "max_steps": 4
+  },
+  {
+    "id": "medium_05",
+    "question": "Look up the chemical symbol for sodium, then count how many letters it has.",
+    "difficulty": "medium",
+    "expected_answer": "2",
+    "expected_tools": ["lookup", "text_date"],
+    "max_steps": 4
+  },
+  {
+    "id": "medium_06",
+    "question": "Look up the largest planet in the solar system, then count the letters in its name.",
+    "difficulty": "medium",
+    "expected_answer": "7",
+    "expected_tools": ["lookup", "text_date"],
+    "max_steps": 4
+  },
+  {
+    "id": "medium_07",
+    "question": "What is the average of 12, 18, and 24?",
+    "difficulty": "medium",
+    "expected_answer": "18",
+    "expected_tools": ["calculator"],
+    "max_steps": 3
+  },
+  {
+    "id": "medium_08",
+    "question": "How many days after 2024-07-04 is 2024-07-14?",
+    "difficulty": "medium",
+    "expected_answer": "10",
+    "expected_tools": ["text_date"],
+    "max_steps": 3
+  },
+  {
+    "id": "medium_09",
+    "question": "A rectangle is 12 cm long and 5 cm wide. What is its area in square centimeters?",
+    "difficulty": "medium",
+    "expected_answer": "60",
+    "expected_tools": ["calculator"],
+    "max_steps": 4
+  },
+  {
+    "id": "medium_10",
+    "question": "Look up the number of sides of a hexagon, count the letters in 'triangle', and add the two numbers.",
+    "difficulty": "medium",
+    "expected_answer": "14",
+    "expected_tools": ["lookup", "text_date", "calculator"],
+    "max_steps": 5
+  },
+  {
+    "id": "hard_01",
+    "question": "Prove that the sum of the first 10 positive integers is 55, and return the final number.",
+    "difficulty": "hard",
+    "expected_answer": "55",
+    "expected_tools": ["calculator"],
+    "max_steps": 4
+  },
+  {
+    "id": "hard_02",
+    "question": "Debug this Python expression and return the corrected value: (8 + 4 * 2",
+    "difficulty": "hard",
+    "expected_answer": "16",
+    "expected_tools": ["calculator"],
+    "max_steps": 4
+  },
+  {
+    "id": "hard_03",
+    "question": "A train travels 240 km in 3 hours, then 180 km in 2 hours. What is its average speed in km/h for the whole trip?",
+    "difficulty": "hard",
+    "expected_answer": "84",
+    "expected_tools": ["calculator"],
+    "max_steps": 5
+  },
+  {
+    "id": "hard_04",
+    "question": "Compare the cost per kilogram: 3 kg for $12 versus 5 kg for $18. Return the lower cost per kilogram.",
+    "difficulty": "hard",
+    "expected_answer": "3.6",
+    "expected_tools": ["calculator"],
+    "max_steps": 5
+  },
+  {
+    "id": "hard_05",
+    "question": "Analyze this pricing: a 3-pack costs $12, a 5-pack costs $18, and a 10-pack costs $32. Return the lowest price per item.",
+    "difficulty": "hard",
+    "expected_answer": "3.2",
+    "expected_tools": ["calculator"],
+    "max_steps": 5
+  },
+  {
+    "id": "hard_06",
+    "question": "Debug the logic and compute the correct total: three items cost 19.99, 5.49, and 12.50, but a 10% discount applies only to the first item. Return the final total without rounding.",
+    "difficulty": "hard",
+    "expected_answer": "35.981",
+    "expected_tools": ["calculator"],
+    "max_steps": 5
+  },
+  {
+    "id": "hard_07",
+    "question": "Prove whether 97 is prime by checking divisors up to its square root. Answer yes or no.",
+    "difficulty": "hard",
+    "expected_answer": "yes",
+    "expected_tools": ["calculator"],
+    "max_steps": 6
+  },
+  {
+    "id": "hard_08",
+    "question": "A task takes 3 people 12 days. How many days would it take 4 people at the same rate? Return the number of days.",
+    "difficulty": "hard",
+    "expected_answer": "9",
+    "expected_tools": ["calculator"],
+    "max_steps": 5
+  },
+  {
+    "id": "hard_09",
+    "question": "Compare two investments: $1,000 at 5% simple interest for 3 years versus $1,000 at 4% compounded annually for 3 years. Which earns more, and by how much? Return only the difference in dollars.",
+    "difficulty": "hard",
+    "expected_answer": "25.136",
+    "expected_tools": ["calculator"],
+    "max_steps": 6
+  },
+  {
+    "id": "hard_10",
+    "question": "Look up the speed of light, then calculate how far light travels in 0.5 seconds. Return the distance in meters without commas.",
+    "difficulty": "hard",
+    "expected_answer": "149896229",
+    "expected_tools": ["lookup", "calculator"],
+    "max_steps": 5
+  }
+]

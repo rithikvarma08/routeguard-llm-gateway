@@ -1,0 +1,58 @@
+{
+  "question": "A task takes 3 people 12 days. How many days would it take 4 people at the same rate? Return the number of days.",
+  "final_answer": "9",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000161175,
+  "total_latency_ms": 2819.12,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "35e04753-9099-48ef-a4f1-835b36c43062",
+      "model": "openai/gpt-oss-120b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 3 failed attempt(s) before success | fallback from openai/gpt-oss-20b",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_909fd341-7986-4155-8bc6-d41a8950b2f3",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"(3 * 12) / 4\"}",
+          "result": "9",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 484,
+      "output_tokens": 72,
+      "cost_usd": 0.00011579999999999998,
+      "latency_ms": 2315.88,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "9bb3fb09-cd39-4540-8bd0-28f044a91536",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "FINAL ANSWER: 9",
+      "tool_calls": [],
+      "input_tokens": 517,
+      "output_tokens": 22,
+      "cost_usd": 4.5375e-05,
+      "latency_ms": 503.24,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

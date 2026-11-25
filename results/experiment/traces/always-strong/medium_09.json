@@ -1,0 +1,58 @@
+{
+  "question": "A rectangle is 12 cm long and 5 cm wide. What is its area in square centimeters?",
+  "final_answer": "60",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000153375,
+  "total_latency_ms": 4304.67,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "b96f32d3-c6f3-48f3-b76b-e63a52a167fd",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_a0f263ae-738f-43ef-a72d-74a7ff3c1697",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"12 * 5\"}",
+          "result": "60",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 475,
+      "output_tokens": 61,
+      "cost_usd": 0.00010784999999999999,
+      "latency_ms": 2149.97,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "573662e9-8d4e-41a6-9602-ff8ef194f71e",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 60",
+      "tool_calls": [],
+      "input_tokens": 503,
+      "output_tokens": 26,
+      "cost_usd": 4.5524999999999995e-05,
+      "latency_ms": 2154.7,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

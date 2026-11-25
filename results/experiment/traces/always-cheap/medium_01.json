@@ -1,0 +1,83 @@
+{
+  "question": "Look up the capital of Canada, then count the letters in its name.",
+  "final_answer": "6",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.000189525,
+  "total_latency_ms": 2989.74,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "daf1aca7-5ab3-4a03-aaed-62c77f0641da",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_c993e1dd-8319-4f2d-bedb-89354a7e8270",
+          "name": "lookup",
+          "arguments": "{\"query\":\"capital of Canada\"}",
+          "result": "Ottawa",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 469,
+      "output_tokens": 64,
+      "cost_usd": 5.4375e-05,
+      "latency_ms": 550.91,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "74149e1e-b3a2-4be5-a018-29dc9736b594",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_59f38ff1-f5eb-486b-846a-969d092a0f21",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Ottawa\"}",
+          "result": "6",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 496,
+      "output_tokens": 43,
+      "cost_usd": 5.009999999999999e-05,
+      "latency_ms": 295.12,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "e85548f6-9a34-42b9-995c-e46a068f0d43",
+      "model": "openai/gpt-oss-120b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 3 failed attempt(s) before success | fallback from openai/gpt-oss-20b",
+      "content": "FINAL ANSWER: 6",
+      "tool_calls": [],
+      "input_tokens": 527,
+      "output_tokens": 10,
+      "cost_usd": 8.505e-05,
+      "latency_ms": 2143.71,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

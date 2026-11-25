@@ -1,0 +1,82 @@
+{
+  "question": "Look up the chemical symbol for sodium, then count how many letters it has.",
+  "final_answer": "2",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.0003225,
+  "total_latency_ms": 1582.32,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "07e2dcdf-65e5-4554-ac7d-3626d62cecbe",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_528217c8-d050-41af-9890-eed2650dec1f",
+          "name": "lookup",
+          "arguments": "{\"query\":\"chemical symbol for sodium\"}",
+          "result": "Na",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 470,
+      "output_tokens": 115,
+      "cost_usd": 0.0001395,
+      "latency_ms": 678.62,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "be71dfb7-0588-4d7b-ad81-4134a848d104",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_20eb63d7-1e19-43ec-9614-da344ef7a905",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Na\"}",
+          "result": "2",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 497,
+      "output_tokens": 39,
+      "cost_usd": 9.794999999999998e-05,
+      "latency_ms": 500.58,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "d088c7cb-96ff-44c8-974d-5c0963e043b1",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2)",
+      "content": "FINAL ANSWER: 2",
+      "tool_calls": [],
+      "input_tokens": 527,
+      "output_tokens": 10,
+      "cost_usd": 8.505e-05,
+      "latency_ms": 403.12,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "question": "What is 15% of 240?",
+  "final_answer": "36",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.69e-05,
+  "total_latency_ms": 2746.04,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "0e77d596-ecb0-4226-b745-3cdea86f9d70",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_8846af70-02f9-4a1b-8fad-b48a825efcb2",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"0.15 * 240\"}",
+          "result": "36",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 463,
+      "output_tokens": 55,
+      "cost_usd": 5.1225e-05,
+      "latency_ms": 592.8,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "20ba6d12-afe3-47a4-9959-b40ba45a2f73",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 36",
+      "tool_calls": [],
+      "input_tokens": 493,
+      "output_tokens": 29,
+      "cost_usd": 4.5675e-05,
+      "latency_ms": 2153.24,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

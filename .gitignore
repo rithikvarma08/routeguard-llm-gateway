@@ -1,0 +1,24 @@
+# Secrets and local state
+.env
+.venv/
+venv/
+data/
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local reference material
+DOC-*.pdf
+reference.txt

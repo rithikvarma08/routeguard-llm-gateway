@@ -1,0 +1,83 @@
+{
+  "question": "Look up the chemical symbol for sodium, then count how many letters it has.",
+  "final_answer": "2",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.000206025,
+  "total_latency_ms": 4478.73,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "a7e2f37b-91c3-49cb-b0af-2466a1d9e272",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_2d00f68a-1eaa-44ea-94ed-7c5cbd5944e3",
+          "name": "lookup",
+          "arguments": "{\"query\":\"chemical symbol for sodium\"}",
+          "result": "Na",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 470,
+      "output_tokens": 76,
+      "cost_usd": 5.8049999999999995e-05,
+      "latency_ms": 484.85,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "c798c719-0779-47b1-aef3-becbc371bcba",
+      "model": "openai/gpt-oss-120b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 3 failed attempt(s) before success | fallback from openai/gpt-oss-20b",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_8517e680-3721-4d4d-aaf4-b100efdb0b08",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Na\"}",
+          "result": "2",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 497,
+      "output_tokens": 39,
+      "cost_usd": 9.794999999999998e-05,
+      "latency_ms": 2058.24,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "2117087e-9a43-4d92-a639-218821991625",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "policy override: always-cheap | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 2",
+      "tool_calls": [],
+      "input_tokens": 527,
+      "output_tokens": 35,
+      "cost_usd": 5.0024999999999996e-05,
+      "latency_ms": 1935.64,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "question": "A train travels 240 km in 3 hours, then 180 km in 2 hours. What is its average speed in km/h for the whole trip?",
+  "final_answer": "84",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0001845,
+  "total_latency_ms": 4157.01,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "98866dc6-c4a1-43ad-9524-ff97a49ff58d",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multi-step word problem, multi-step language (score 3 >= 2) | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_a3c7893b-ea35-4f4c-a9fa-156ea4b1801e",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"420/5\"}",
+          "result": "84",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 487,
+      "output_tokens": 87,
+      "cost_usd": 0.00012525,
+      "latency_ms": 2220.6,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "fefa3e8a-dc82-44b2-8070-c18aec8e5a13",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multi-step word problem, multi-step language (score 3 >= 2) | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 84",
+      "tool_calls": [],
+      "input_tokens": 514,
+      "output_tokens": 69,
+      "cost_usd": 5.925e-05,
+      "latency_ms": 1936.41,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

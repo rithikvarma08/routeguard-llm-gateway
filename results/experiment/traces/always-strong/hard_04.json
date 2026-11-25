@@ -1,0 +1,83 @@
+{
+  "question": "Compare the cost per kilogram: 3 kg for $12 versus 5 kg for $18. Return the lower cost per kilogram.",
+  "final_answer": "3.6",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.000292425,
+  "total_latency_ms": 6538.69,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "90a43788-8881-47ef-963d-5a0bef2a3b5e",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_7ed507da-b358-4a30-b78b-a9abe5585d09",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"12/3\"}",
+          "result": "4",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 481,
+      "output_tokens": 86,
+      "cost_usd": 6.1875e-05,
+      "latency_ms": 2036.68,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "75a92aba-ba1c-4192-a856-7464005a46be",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_2ef07264-c0bd-4293-a088-4b6e256f7e7a",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"18/5\"}",
+          "result": "3.6",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 508,
+      "output_tokens": 80,
+      "cost_usd": 0.0001242,
+      "latency_ms": 2307.67,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "3b1c8897-e718-4247-b24b-b259bf738878",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 3.6",
+      "tool_calls": [],
+      "input_tokens": 537,
+      "output_tokens": 43,
+      "cost_usd": 0.00010635,
+      "latency_ms": 2194.34,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

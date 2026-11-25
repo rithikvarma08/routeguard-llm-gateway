@@ -1,0 +1,57 @@
+{
+  "question": "What is the average of 12, 18, and 24?",
+  "final_answer": "18",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0002007,
+  "total_latency_ms": 3674.25,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "92649122-80d6-48f7-80e4-cd5f56be9706",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_ea5b2431-c333-49b5-9210-38550c0f6910",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"(12 + 18 + 24) / 3\"}",
+          "result": "18",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 469,
+      "output_tokens": 68,
+      "cost_usd": 0.00011114999999999999,
+      "latency_ms": 2549.39,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "a3678dd6-8056-4f86-9400-61fdd8695204",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 1 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 18",
+      "tool_calls": [],
+      "input_tokens": 505,
+      "output_tokens": 23,
+      "cost_usd": 8.955e-05,
+      "latency_ms": 1124.86,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

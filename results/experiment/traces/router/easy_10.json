@@ -1,0 +1,57 @@
+{
+  "question": "What is 100 minus 37?",
+  "final_answer": "63",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.24e-05,
+  "total_latency_ms": 783.95,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "f0460401-1789-4310-ae53-6eb22cef8629",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_14dcdee4-88e2-43ee-8dc3-e8afc518b2f4",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"100 - 37\"}",
+          "result": "63",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 462,
+      "output_tokens": 41,
+      "cost_usd": 4.6949999999999996e-05,
+      "latency_ms": 262.92,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "9b4e7627-844c-4db7-8b89-ff266598a780",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: 63",
+      "tool_calls": [],
+      "input_tokens": 490,
+      "output_tokens": 29,
+      "cost_usd": 4.545e-05,
+      "latency_ms": 521.03,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

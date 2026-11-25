@@ -1,0 +1,82 @@
+{
+  "question": "Look up the capital of Canada, then count the letters in its name.",
+  "final_answer": "6",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 3,
+  "total_cost_usd": 0.0002946,
+  "total_latency_ms": 1597.37,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "6e83c04d-8010-43ad-aed3-8b106eab6c0c",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_f1734fcf-1c11-4901-976f-54041cc124c9",
+          "name": "lookup",
+          "arguments": "{\"query\":\"capital of Canada\"}",
+          "result": "Ottawa",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 469,
+      "output_tokens": 67,
+      "cost_usd": 0.00011054999999999998,
+      "latency_ms": 620.83,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "e1da2d79-c418-4577-8cf0-45ace3606f79",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_1c272c3f-a07c-4551-9728-d8b3b2883e58",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"Ottawa\"}",
+          "result": "6",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 496,
+      "output_tokens": 41,
+      "cost_usd": 9.899999999999998e-05,
+      "latency_ms": 446.02,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "8e973a76-3a75-48cf-af72-0e122a17d56c",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multiple tool intents, multi-step language (score 3 >= 2)",
+      "content": "FINAL ANSWER: 6",
+      "tool_calls": [],
+      "input_tokens": 527,
+      "output_tokens": 10,
+      "cost_usd": 8.505e-05,
+      "latency_ms": 530.52,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "question": "Look up the number of sides of a hexagon, count the letters in 'triangle', and add the two numbers.",
+  "final_answer": "14",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 4,
+  "total_cost_usd": 0.00037125,
+  "total_latency_ms": 8327.51,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "c96b96ce-9866-4251-a43b-ccfc6ad444e6",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_090e01ea-1f96-4d50-91f1-c25abcdaaeb4",
+          "name": "lookup",
+          "arguments": "{\"query\":\"number of sides of a hexagon\"}",
+          "result": "6",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 478,
+      "output_tokens": 72,
+      "cost_usd": 0.0001149,
+      "latency_ms": 2211.04,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "59516558-362f-483e-aba8-0effa6f267a9",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_5497b5f0-44cd-4d10-9d42-22a72e6924e8",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"letter_count\",\"value\":\"triangle\"}",
+          "result": "8",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 508,
+      "output_tokens": 39,
+      "cost_usd": 9.96e-05,
+      "latency_ms": 2148.81,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 3,
+      "request_id": "eeda6e6e-9fc0-40fc-836c-d20b15ab87f9",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_35e364b2-cdf2-4fa1-9dc8-b4aaff893dff",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"6 + 8\"}",
+          "result": "14",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 538,
+      "output_tokens": 44,
+      "cost_usd": 0.00010709999999999999,
+      "latency_ms": 2114.89,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 4,
+      "request_id": "23b9962d-21ed-46e7-bfad-2ba83457ffb7",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: 14",
+      "tool_calls": [],
+      "input_tokens": 566,
+      "output_tokens": 24,
+      "cost_usd": 4.9649999999999994e-05,
+      "latency_ms": 1852.77,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

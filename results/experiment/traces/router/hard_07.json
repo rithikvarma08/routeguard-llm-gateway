@@ -1,0 +1,58 @@
+{
+  "question": "Prove whether 97 is prime by checking divisors up to its square root. Answer yes or no.",
+  "final_answer": "yes",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.000199575,
+  "total_latency_ms": 2388.9,
+  "models_used": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "bd4c2a17-8606-4a4e-a7a6-e99397f3e69f",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: reasoning keyword 'prove', tool use required (score 3 >= 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_ae06adc6-d074-4243-9d24-6c64623efe50",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"sqrt(97)\"}",
+          "result": "9.8488578018",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 476,
+      "output_tokens": 107,
+      "cost_usd": 0.0001356,
+      "latency_ms": 494.96,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "e422c7d7-920f-43d8-a848-a447817064dd",
+      "model": "openai/gpt-oss-20b",
+      "route": "strong",
+      "route_reason": "strong: reasoning keyword 'prove', tool use required (score 3 >= 2) | 3 failed attempt(s) before success | fallback from openai/gpt-oss-120b",
+      "content": "FINAL ANSWER: yes",
+      "tool_calls": [],
+      "input_tokens": 509,
+      "output_tokens": 86,
+      "cost_usd": 6.3975e-05,
+      "latency_ms": 1893.94,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

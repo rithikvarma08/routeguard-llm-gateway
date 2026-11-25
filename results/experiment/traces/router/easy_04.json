@@ -1,0 +1,57 @@
+{
+  "question": "What is the chemical symbol for gold?",
+  "final_answer": "Au",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 9.5925e-05,
+  "total_latency_ms": 886.78,
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "49cfb755-cec8-49bb-b3a1-e99b203a8433",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_60028952-d066-40f5-a9b8-5e4f2ee238c7",
+          "name": "lookup",
+          "arguments": "{\"query\":\"chemical symbol for gold\"}",
+          "result": "Au",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 462,
+      "output_tokens": 57,
+      "cost_usd": 5.175e-05,
+      "latency_ms": 456.05,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "0d0de25a-eaae-4eac-8244-7cce149088a0",
+      "model": "openai/gpt-oss-20b",
+      "route": "cheap",
+      "route_reason": "cheap: tool use required (score 1 < 2)",
+      "content": "FINAL ANSWER: Au",
+      "tool_calls": [],
+      "input_tokens": 489,
+      "output_tokens": 25,
+      "cost_usd": 4.4174999999999996e-05,
+      "latency_ms": 430.73,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

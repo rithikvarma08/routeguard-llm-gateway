@@ -1,0 +1,57 @@
+{
+  "question": "How many days after 2024-07-04 is 2024-07-14?",
+  "final_answer": "10",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0002133,
+  "total_latency_ms": 4057.93,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "cdb9826a-1113-48b2-b86f-ba2ce275a424",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_ffc342d2-3f5d-4c47-9f35-a0485dd4de98",
+          "name": "text_date",
+          "arguments": "{\"operation\":\"days_between\",\"value\":\"2024-07-04,2024-07-14\"}",
+          "result": "10",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 474,
+      "output_tokens": 83,
+      "cost_usd": 0.0001209,
+      "latency_ms": 2009.07,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "d4b85f7f-c0e7-4f75-a98a-7074a76164c6",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong | 2 failed attempt(s) before success",
+      "content": "FINAL ANSWER: 10",
+      "tool_calls": [],
+      "input_tokens": 516,
+      "output_tokens": 25,
+      "cost_usd": 9.24e-05,
+      "latency_ms": 2048.86,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "question": "What is the capital of Japan?",
+  "final_answer": "Tokyo",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0001926,
+  "total_latency_ms": 985.04,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "bb280240-4c18-42c9-b7b6-b3b44295e3e4",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_ca41b23f-e2fe-4dd3-8ec6-5fa0f241fcaf",
+          "name": "lookup",
+          "arguments": "{\"query\":\"capital of Japan\"}",
+          "result": "Tokyo",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 461,
+      "output_tokens": 62,
+      "cost_usd": 0.00010635,
+      "latency_ms": 692.5,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "a3037333-cb71-43c0-84d2-f5f60643b0a1",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "policy override: always-strong",
+      "content": "FINAL ANSWER: Tokyo",
+      "tool_calls": [],
+      "input_tokens": 487,
+      "output_tokens": 22,
+      "cost_usd": 8.625e-05,
+      "latency_ms": 292.54,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

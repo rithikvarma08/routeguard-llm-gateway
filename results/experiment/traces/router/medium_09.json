@@ -1,0 +1,57 @@
+{
+  "question": "A rectangle is 12 cm long and 5 cm wide. What is its area in square centimeters?",
+  "final_answer": "60",
+  "finished": true,
+  "hit_step_limit": false,
+  "repeated_call": false,
+  "error": null,
+  "steps_used": 2,
+  "total_cost_usd": 0.0001977,
+  "total_latency_ms": 1195.56,
+  "models_used": [
+    "openai/gpt-oss-120b"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "request_id": "b2c77454-6962-4304-ac47-a014e8396e6b",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multi-step word problem (score 2 >= 2)",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "fc_bf42c8a7-4405-4d09-915e-df94f53a4764",
+          "name": "calculator",
+          "arguments": "{\"expression\":\"12 * 5\"}",
+          "result": "60",
+          "repeated": false,
+          "error": null
+        }
+      ],
+      "input_tokens": 475,
+      "output_tokens": 61,
+      "cost_usd": 0.00010784999999999999,
+      "latency_ms": 653.09,
+      "cache_hit": false,
+      "finish_reason": "tool_calls",
+      "error": null
+    },
+    {
+      "step": 2,
+      "request_id": "3b91ccc0-5ec0-4f46-8e64-7d51867719e4",
+      "model": "openai/gpt-oss-120b",
+      "route": "strong",
+      "route_reason": "strong: tool use required, multi-step word problem (score 2 >= 2)",
+      "content": "FINAL ANSWER: 60",
+      "tool_calls": [],
+      "input_tokens": 503,
+      "output_tokens": 24,
+      "cost_usd": 8.984999999999999e-05,
+      "latency_ms": 542.47,
+      "cache_hit": false,
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}
