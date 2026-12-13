@@ -5,6 +5,9 @@ description = "LLM gateway with auto-routing, LLMOps, and agent evals"
 requires-python = ">=3.11"
 
 [tool.pytest.ini_options]
+# Ensure the repo root is importable when pytest is invoked as a bare
+# executable (as CI does), so tests can import the `app` package.
+pythonpath = ["."]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
